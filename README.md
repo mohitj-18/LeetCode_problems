@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/mohitj-18/LeetCode_problems/tree/master/0002-add-two-numbers) |
 | [0061-rotate-list](https://github.com/mohitj-18/LeetCode_problems/tree/master/0061-rotate-list) |
+| [2181-merge-nodes-in-between-zeros](https://github.com/mohitj-18/LeetCode_problems/tree/master/2181-merge-nodes-in-between-zeros) |
 ## Recursion
 |  |
 | ------- |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/mohitj-18/LeetCode_problems/tree/master/0059-spiral-matrix-ii) |
 | [0537-complex-number-multiplication](https://github.com/mohitj-18/LeetCode_problems/tree/master/0537-complex-number-multiplication) |
+| [2181-merge-nodes-in-between-zeros](https://github.com/mohitj-18/LeetCode_problems/tree/master/2181-merge-nodes-in-between-zeros) |
 ## Rolling Hash
 |  |
 | ------- |
