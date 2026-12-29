@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/mohitj-18/LeetCode_problems/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/mohitj-18/LeetCode_problems/tree/master/0036-valid-sudoku) |
 | [0046-permutations](https://github.com/mohitj-18/LeetCode_problems/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/mohitj-18/LeetCode_problems/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/mohitj-18/LeetCode_problems/tree/master/0049-group-anagrams) |
 | [0059-spiral-matrix-ii](https://github.com/mohitj-18/LeetCode_problems/tree/master/0059-spiral-matrix-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/mohitj-18/LeetCode_problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/mohitj-18/LeetCode_problems/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/mohitj-18/LeetCode_problems/tree/master/0018-4sum) |
+| [0047-permutations-ii](https://github.com/mohitj-18/LeetCode_problems/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/mohitj-18/LeetCode_problems/tree/master/0049-group-anagrams) |
 | [0274-h-index](https://github.com/mohitj-18/LeetCode_problems/tree/master/0274-h-index) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/mohitj-18/LeetCode_problems/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -287,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/mohitj-18/LeetCode_problems/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/mohitj-18/LeetCode_problems/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/mohitj-18/LeetCode_problems/tree/master/0047-permutations-ii) |
 ## Simulation
 |  |
 | ------- |
